@@ -1,0 +1,54 @@
+{
+ "name": "Super Shinwari Restaurant",
+ "slug": "super-shinwari-hyderabad-mockup",
+ "city": "Hyderabad (Sindh)",
+ "type": "Family restaurant / Shinwari BBQ and karahi",
+ "address": "Unit No 7, Latifabad, Hyderabad, Sindh 71000, Pakistan",
+ "phone": "+92 314 2682432",
+ "hours": "7:00 PM-3:00 AM daily",
+ "rating": 4.0,
+ "review_count": 623,
+ "facts": [
+  {
+   "fact": "Phone +923142682432, Unit No 7 Latifabad, offering mutton karahi, hours 7PM-3AM daily",
+   "source": "Instagram location place, checked 2026-12-24",
+   "url": "https://www.instagram.com/explore/locations/103298008402943"
+  },
+  {
+   "fact": "4.0/623 Google reviews, Unit No 7 Latifabad Hyderabad, Phone +923142682432",
+   "source": "evendo.com, crawl 13 days before 2026-12-24",
+   "url": "https://evendo.com/locations/pakistan/sindh/restaurant/super-shinwari-restaurant"
+  },
+  {
+   "fact": "4.0/781, Latifabad Unit 7 Hyderabad, Phone +92 314 2682432, hours 19:00-03:00 daily",
+   "source": "eatoutmap.com, crawl 15 days before 2026-12-24",
+   "url": "http://eatoutmap.com/en/pakistan/hyderabad/super-shinwari-restaurant"
+  },
+  {
+   "fact": "Brown karahi, BBQ, seekh kababs; open-air/rooftop seating, quick friendly service (attributed on site)",
+   "source": "mulk.pk Hyderabad guide, crawl 21 hours before 2026-12-24 (via hunt-day51.json)",
+   "url": ""
+  },
+  {
+   "fact": "Naan served (attributed on site)",
+   "source": "eatoutmap summary (via hunt-day51.json)",
+   "url": "http://eatoutmap.com/en/pakistan/hyderabad/super-shinwari-restaurant"
+  }
+ ],
+ "signature_items": [
+  "mutton karahi",
+  "brown karahi (attributed)",
+  "BBQ (attributed)",
+  "seekh kababs (attributed)",
+  "naan (attributed)"
+ ],
+ "review_themes": [
+  "4.0 rating across 623 Google reviews (evendo mirror); 781 on eatoutmap",
+  "Open-air/rooftop seating (mulk.pk guide, attributed)",
+  "Quick friendly service (mulk.pk guide, attributed)",
+  "Late-night hours 7PM-3AM daily"
+ ],
+ "no_website_evidence": "Searches 2026-12-24 found Instagram location and third-party directories only, no official own domain.",
+ "logo_status": "Plain wordmark - no verified real logo found.",
+ "source_file": "~/workspace/goals/daily-pakistani-business-demo-websites/hidden_files/hunt-day51.json picks[1]"
+}
